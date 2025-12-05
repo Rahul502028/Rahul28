@@ -1,4 +1,4 @@
 # Rahul28
-this is my git repositary
+This Is My Git Repositary
 <br>
 Author - Rahul Jamod
